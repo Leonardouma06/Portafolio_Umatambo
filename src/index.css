@@ -1,0 +1,40 @@
+:root {
+  --fondo: #3a5a78;
+  --header: #1e3a5f;
+  --tarjeta: #2f4d6b;
+  --rojo: #ef4444;
+  --azul: #1e90ff;
+  --azul-claro: #38bdf8;
+  --texto: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+a { text-decoration: none; color: inherit; }
+.rojo { color: var(--rojo); }
+
+main { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+.seccion {
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.seccion:last-child { border-bottom: none; }
+.seccion-titulo { font-size: 1.5rem; margin-bottom: 36px; }
+img { max-width: 100%; display: block; }
+
+@media (max-width: 1024px) {
+  .seccion { padding: 56px 0; }
+}
+
+@media (max-width: 600px) {
+  main { padding: 0 16px; }
+  .seccion { padding: 40px 0; }
+  .seccion-titulo { font-size: 1.25rem; margin-bottom: 24px; }
+}

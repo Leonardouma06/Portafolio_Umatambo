@@ -1,0 +1,9 @@
+.btn-regresar {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  color: inherit;
+}
